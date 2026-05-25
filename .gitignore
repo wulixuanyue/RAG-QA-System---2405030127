@@ -9,9 +9,7 @@ chroma_db/
 .idea/
 .vscode/
 *.egg-info/
-dist/
 build/
-*.exe
 *.spec
 .streamlit/secrets.toml
 .DS_Store
